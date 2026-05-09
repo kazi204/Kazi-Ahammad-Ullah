@@ -1,0 +1,11 @@
+{
+  "apiKey": "AIzaSyDD01l_8DVzIzIRHDGZ8LIxXFzxFj2SXCw",
+  "authDomain": "robo-breathlink.firebaseapp.com",
+  "databaseURL": "https://robo-breathlink-default-rtdb.firebaseio.com",
+  "projectId": "robo-breathlink",
+  "storageBucket": "robo-breathlink.firebasestorage.app",
+  "messagingSenderId": "258240294844",
+  "appId": "1:258240294844:web:08db27622b6ed4650205b9",
+  "measurementId": "G-M553D1GEP0",
+  "firestoreDatabaseId": "(default)"
+}
